@@ -3,7 +3,7 @@
 ### Full-Stack Developer | React | Vite | Django
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&width=650&lines=Building+ideas+into+digital+solutions.;Developing+modern+full-stack+applications.;Exploring+AI+and+emerging+technologies.;Learning%2C+building%2C+and+growing+every+day." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&width=650&lines=Building+ideas+into+digital+solutions.;Developing+modern+full-stack+applications.;Learning+AI;shipping+real-world+projects." />
 </p>
 
 I'm a Full-Stack Developer and Computer Science student at the **University of Nairobi**, passionate about building modern, practical and scalable software solutions.
@@ -35,7 +35,7 @@ I believe software development is a continuous learning journey. Every project i
 ### Backend Development & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,postgresql" />
+  <img src="https://skillicons.dev/icons?i=python,django,postgresql,firebase" />
 </p>
 
 ### Tools & Deployment
@@ -50,36 +50,59 @@ I believe software development is a continuous learning journey. Every project i
 
 I enjoy building applications that address practical challenges and explore different areas of software engineering.
 
+### 🏠 KejaLink
+**PropTech — Tenant and Landlord Management**
+
+KejaLink is a modern property technology platform for tenant-landlord interactions, maintenance ticketing and rent tracking.
+
+- Real-time maintenance ticketing.
+- Automated rent tracking.
+- Secure, role-based dashboards.
+- Tenant and property manager workflows.
+
+**Stack:** React · Redux Toolkit · Firebase
+
+🔗 [Live Application](https://kejalink-project.vercel.app) · [Source Code](https://github.com/tugiii45/KEJALINK_Project)
+
+### 🌐 Alpha 3D Twin
+**3D Web Experience**
+
+A browser-based 3D twin experience and my newest public project.
+
+- Interactive web experience.
+- Modern frontend implementation.
+- Public HTML-based project.
+
+**Stack:** HTML · Web Technologies
+
+🔗 [Source Code](https://github.com/tugiii45/Alpha-3D-Twin)
+
+### 💈 Turevia Barbershop
+**Barbershop Business Platform**
+
+A JavaScript project designed for a modern barbershop experience.
+
+- Business-focused web interface.
+- Responsive customer-facing features.
+- Tailored for digital appointment and service discovery.
+
+**Stack:** JavaScript · HTML · CSS
+
+🔗 [Source Code](https://github.com/tugiii45/turevia_barbershop)
 
 ### 🏡 Seer Green Rentals
 **Rental Management Platform**
 
-A full-stack rental management application designed to streamline property operations, tenant management and rental payment tracking.
+A full-stack rental management application for property operations, tenant management and rental payment tracking.
 
 - Property and unit management.
 - Tenant registration and management.
 - Rental invoicing and payment tracking.
-- Expense management.
-- Centralised rental operations and records.
+- Expense management and centralised records.
 
 **Stack:** Django · React · PostgreSQL · Render
 
-🔗 [Live Application](https://seer-green.co.ke)
-
-
-
-### 🏥 PulsePath
-**Healthcare Management Platform**
-
-A healthcare management application focused on patient care coordination, medication tracking and recovery monitoring.
-
-- Patient and appointment management.
-- Clinical records and diagnosis management.
-- Medication schedules and adherence tracking.
-- Side-effect reporting and recovery monitoring.
-- Multi-hospital architecture.
-
-**Stack:** Django REST Framework · React · PostgreSQL
+🔗 [Live Application](https://seer-green.co.ke) · [Source Code](https://github.com/tugiii45/Seer_green)
 
 ### 🌐 Turevia Technologies
 **Software Development & Digital Solutions**
@@ -115,12 +138,16 @@ I'm always open to exploring new technologies, collaborating on interesting proj
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tugiii45&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tugiii45&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tugiii45&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tugiii45&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=tugiii45&theme=tokyonight&hide_border=true" width="70%" />
+  <img src="https://nirzak-streak-stats.vercel.app/?user=tugiii45&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" width="70%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tugiii45&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
@@ -149,6 +176,6 @@ I'm always interested in connecting with developers, exchanging ideas, exploring
 
 <p align="center">
   <b>Building. Learning. Innovating.</b>
-  <br/>
+  <br />
   <i>"The best way to predict the future is to build it."</i>
 </p>
